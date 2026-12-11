@@ -1,21 +1,60 @@
-# Glyph Lyrics
+<p align="center">
+  <img src="assets/hero.gif" alt="Glyph Lyrics: a lyric line being sung word by word next to the app's name" width="100%">
+</p>
 
-Glyph Lyrics shows synced lyrics for the song playing on your phone, in full screen. It follows the music from known music apps (Spotify, YouTube Music and others) through notification access. The current line is highlighted, and the current word too when the lyrics carry word timing. Tap a line to jump there.
+<p align="center">
+  <a href="https://github.com/pauwma/glyph-lyrics/releases"><img src="assets/download.png" alt="Download the APK" width="252"></a>
+</p>
 
-- Songs you have heard before keep their lyrics on the phone, so they work offline.
-- You can also use your own `.lrc` files from a folder you pick.
-- Every phone with Android 14 or newer can use the app. A Nothing phone is needed only for the optional link to Glyph Museum.
-- If Glyph Museum is installed on the same phone, the app can send it the lyrics of the song playing. That setting is off by default and appears only when Glyph Museum is installed.
+<p align="center">
+  <a href="#install">Install</a> &nbsp;·&nbsp; <a href="#looks">Looks</a> &nbsp;·&nbsp; <a href="PRIVACY.md">Privacy</a> &nbsp;·&nbsp; <a href="#removal-requests">Removal requests</a>
+</p>
+
+<br>
+
+Glyph Lyrics shows synced lyrics for the song playing on your phone, in full screen. It follows the music app you choose, highlights the line being sung and, when the lyrics carry word timing, the word too. Tap any line to jump there.
+
+<p align="center">
+  <img src="assets/screens.png" alt="Three screens of Glyph Lyrics: Wipe and lift, Dots, and Interlude dots" width="100%">
+</p>
+
+## What it does
+
+- **Follows your music.** Pick your music apps in Settings, Music apps. If something else starts playing, the app offers to add it.
+- **Line and word timing.** The current line lights up, and each word wipes in as it is sung.
+- **A seek bar that knows the song.** Tall marks show where each part starts. Drag and it snaps to them, so the chorus is one move away.
+- **Works offline.** The lyrics of up to 200 recent songs stay on the phone.
+- **Your own files.** Use a folder of your own `.lrc` files, on their own or before LRCLIB.
+- **Timing offset.** Nudge a song earlier or later when its lyrics run out of step.
+
+<p align="center">
+  <img src="assets/seek.gif" alt="The seek bar dragged to the start of the next part, where the lyrics jump to its first line" width="100%">
+</p>
+
+## Looks
+
+| | |
+|---|---|
+| **Style** | Wipe and lift, Stage, or Dots |
+| **Font** | NType 82 or NDot 55 |
+| **Text size** | 20 to 56 sp |
+| **Effects** | Focus on the current line, word lift, emphasis on held words, interlude dots |
+
+## Glyph Museum
+
+If Glyph Museum is installed on the same phone, Glyph Lyrics can send it the lyrics of the song playing. The setting is off by default and appears only when Glyph Museum is installed.
 
 ## Install
 
-1. Open [the latest release](https://github.com/pauwma/glyph-lyrics/releases/latest) on your phone.
-2. Download `glyph-lyrics-X.Y.Z.apk` from its Assets and open it.
+Glyph Lyrics needs Android 14 or newer. It is not on Google Play.
+
+1. Open [Releases](https://github.com/pauwma/glyph-lyrics/releases) on your phone.
+2. Download `glyph-lyrics-X.Y.Z.apk` from the latest release and open it.
 3. If Android asks, allow your browser to install apps.
 
 Play Protect may warn about an app installed from outside Google Play. To install it, choose Install anyway.
 
-The app is not on Google Play and does not check for updates itself. To update, install the newer APK from Releases over the one you have.
+The app does not check for updates itself. To update, install the newer APK over the one you have.
 
 ### Automatic updates (optional)
 
@@ -25,12 +64,18 @@ The app is not on Google Play and does not check for updates itself. To update, 
 
 ## Lyrics
 
-Lyrics come from [LRCLIB](https://lrclib.net), a community database. The lyrics belong to their authors and publishers. Glyph Lyrics does not own them and grants no rights to them.
+Lyrics come from [LRCLIB](https://lrclib.net), a community database, or from your own `.lrc` files. The lyrics belong to their authors and publishers. Glyph Lyrics does not own them and grants no rights to them.
 
 ## Privacy
 
-See [PRIVACY.md](PRIVACY.md).
+No accounts, no analytics, no ads. To find lyrics, the app sends the song's title, artist, album and length to LRCLIB. Everything else stays on your phone. The details are in [PRIVACY.md](PRIVACY.md).
 
 ## Removal requests
 
 To ask for something to be removed, ask on X: [@pauwmaa](https://x.com/pauwmaa).
+
+<br>
+
+<p align="center">
+  <sub>Made by <a href="https://x.com/pauwmaa">pauwma</a></sub>
+</p>
