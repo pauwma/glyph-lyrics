@@ -33,7 +33,7 @@ Glyph Lyrics shows synced lyrics for the song playing on your phone, in full scr
 
 ## Looks
 
-| | |
+| Setting | Choices |
 |---|---|
 | **Style** | Wipe and lift, Stage, or Dots |
 | **Font** | NType 82 or NDot 55 |
