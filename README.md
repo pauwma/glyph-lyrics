@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/hero.gif" alt="Glyph Lyrics: a lyric line being sung word by word next to the app's name" width="100%">
+  <img src="assets/hero.gif" alt="Glyph Lyrics: the tagline sung word by word under the app's name, over a dot seek bar" width="100%">
 </p>
 
 <p align="center">
@@ -20,12 +20,21 @@ Glyph Lyrics shows synced lyrics for the song playing on your phone, in full scr
 
 ## What it does
 
-- **Follows your music.** Pick your music apps in Settings, Music apps. If something else starts playing, the app offers to add it.
-- **Line and word timing.** The current line lights up, and each word wipes in as it is sung.
-- **A seek bar that knows the song.** Tall marks show where each part starts. Drag and it snaps to them, so the chorus is one move away.
-- **Works offline.** The lyrics of up to 200 recent songs stay on the phone.
-- **Your own files.** Use a folder of your own `.lrc` files, on their own or before LRCLIB.
+<p align="center">
+  <img src="assets/features.png" alt="Six features: follows your music, line and word timing, a seek bar that knows the song, works offline, your own .lrc files, and a timing offset" width="100%">
+</p>
+
+<details>
+<summary>The same, as text</summary>
+
+- **Follows your music.** Pick your music apps in Settings, Music apps. When a new one starts playing, the app offers to add it.
+- **Line and word timing.** The line lights up and each word wipes in as it is sung. Tap any line to jump there.
+- **Knows the song.** Tall marks on the seek bar show where each part starts. Drag it and it snaps to them.
+- **Works offline.** The lyrics of up to 200 recent songs stay on your phone.
+- **Your own .lrc files.** Use a folder of your own files, on their own or before LRCLIB.
 - **Timing offset.** Nudge a song earlier or later when its lyrics run out of step.
+
+</details>
 
 <p align="center">
   <img src="assets/seek.gif" alt="The seek bar dragged to the start of the next part, where the lyrics jump to its first line" width="100%">
