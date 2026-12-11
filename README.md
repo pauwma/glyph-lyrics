@@ -69,7 +69,7 @@ Glyph Lyrics needs Android 14 or newer. It is not on Google Play.
 
 Play Protect may warn about an app installed from outside Google Play. To install it, choose Install anyway.
 
-Every release APK is scanned before it goes up. 1.0.0: [VirusTotal](https://www.virustotal.com/gui/file/43180ec984ce0a4055d74425d2a091508e81bfde3ab9880e6e2e9e94ea7f35b1). Its SHA-256 is `43180ec984ce0a4055d74425d2a091508e81bfde3ab9880e6e2e9e94ea7f35b1`.
+Every release APK is scanned before it goes up. 1.0.0: [VirusTotal](https://www.virustotal.com/gui/file/43180ec984ce0a4055d74425d2a091508e81bfde3ab9880e6e2e9e94ea7f35b1), [Koodous](https://koodous.com/apks/43180ec984ce0a4055d74425d2a091508e81bfde3ab9880e6e2e9e94ea7f35b1). Its SHA-256 is `43180ec984ce0a4055d74425d2a091508e81bfde3ab9880e6e2e9e94ea7f35b1`.
 
 The app does not check for updates itself. To update, install the newer APK over the one you have.
 
