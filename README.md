@@ -7,7 +7,7 @@
 </p>
 
 <p align="center">
-  <a href="#install">Install</a> &nbsp;·&nbsp; <a href="#looks">Looks</a> &nbsp;·&nbsp; <a href="PRIVACY.md">Privacy</a> &nbsp;·&nbsp; <a href="#removal-requests">Removal requests</a>
+  <a href="#install">Install</a> &nbsp;·&nbsp; <a href="#looks">Looks</a> &nbsp;·&nbsp; <a href="#on-the-glyph-matrix">Glyph Matrix</a> &nbsp;·&nbsp; <a href="PRIVACY.md">Privacy</a> &nbsp;·&nbsp; <a href="#removal-requests">Removal requests</a>
 </p>
 
 <br>
@@ -49,9 +49,15 @@ Glyph Lyrics shows synced lyrics for the song playing on your phone, in full scr
 | **Text size** | 20 to 56 sp |
 | **Effects** | Focus on the current line, word lift, emphasis on held words, interlude dots |
 
-## Glyph Museum
+## On the Glyph Matrix
 
-If Glyph Museum is installed on the same phone, Glyph Lyrics can send it the lyrics of the song playing. The setting is off by default and appears only when Glyph Museum is installed.
+If Glyph Museum is installed on the same phone, Glyph Lyrics can send it the lyrics of the song playing, and its Lyrics theme sings them word by word on the back of the phone. The setting is off by default and appears only when Glyph Museum is installed.
+
+<p align="center">
+  <img src="assets/matrix.gif" alt="A Phone (3) and a Phone (4a) Pro singing a lyric line word by word on their Glyph Matrix" width="100%">
+</p>
+
+<p align="center"><sub>Rendered with the frames Glyph Museum draws for this line. The song is made up.</sub></p>
 
 ## Install
 
