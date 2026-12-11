@@ -63,11 +63,11 @@ If Glyph Museum is installed on the same phone, Glyph Lyrics can send it the lyr
 
 Glyph Lyrics needs Android 14 or newer. It is not on Google Play.
 
-1. Open [Releases](https://github.com/pauwma/glyph-lyrics/releases) on your phone.
-2. Download `glyph-lyrics-X.Y.Z.apk` from the latest release and open it.
-3. If Android asks, allow your browser to install apps.
+**[Read the install guide](INSTALL.md)**: Obtainium, adb or a browser download, with screenshots.
 
-Play Protect may warn about an app installed from outside Google Play. To install it, choose Install anyway.
+The quickest way is [Obtainium](https://github.com/ImranR98/Obtainium): open Add app, paste this repository's URL and tap Install. It also offers new releases as updates.
+
+Opening the APK straight from a browser is blocked on many phones: Play Protect blocks apps that ask for notification access when they come from a browser, and offers no Install anyway. The guide explains why and how to get past it.
 
 ### Security scans
 
@@ -80,13 +80,7 @@ Every release APK is scanned before it goes up.
 
 SHA-256: `43180ec984ce0a4055d74425d2a091508e81bfde3ab9880e6e2e9e94ea7f35b1`
 
-The app does not check for updates itself. To update, install the newer APK over the one you have.
-
-### Automatic updates (optional)
-
-1. Install [Obtainium](https://github.com/ImranR98/Obtainium).
-2. In Obtainium, tap Add app and paste this repository's URL.
-3. Obtainium installs the latest release and offers later ones as updates.
+The app does not check for updates itself. Obtainium does, or install the newer APK over the one you have.
 
 ## Lyrics
 
