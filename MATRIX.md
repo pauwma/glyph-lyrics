@@ -26,6 +26,10 @@ Beat is the part of Glyph Museum that shows your music on the Matrix.
 2. If you see **Notification access**, tap **Allow** and turn Glyph Museum on. That is how Beat sees what is playing.
 3. Turn on **Auto-start**, so Beat takes the Matrix when your music plays.
 
+<p align="center">
+  <img src="assets/matrix-setup/1-beat.png" alt="Glyph Museum's Beat page with Auto-start on, and Themes, Rules and Beat settings below" width="320">
+</p>
+
 ## 3. Pick the Lyrics theme
 
 1. On the Beat page, tap **Themes**.
@@ -33,11 +37,20 @@ Beat is the part of Glyph Museum that shows your music on the Matrix.
 3. Tap the gear on Lyrics to open its settings.
 4. Under **Lyrics from**, turn on **From another app**.
 
+<p align="center">
+  <img src="assets/matrix-setup/2-themes.png" alt="The Themes sheet with Lyrics selected as the default theme and its gear" width="360">
+  <img src="assets/matrix-setup/3-lyrics-settings.png" alt="The Lyrics theme settings with From another app turned on under Lyrics from" width="320">
+</p>
+
 ## 4. Turn on Send to Glyph Museum
 
 1. Open Glyph Lyrics and go to **Settings**.
 2. Under **Glyph Museum**, turn on **Send to Glyph Museum**.
 3. It should say **Verified · Glyph Museum 2.5**. If it doesn't appear, Glyph Museum isn't installed.
+
+<p align="center">
+  <img src="assets/matrix-setup/4-send-to-museum.png" alt="Glyph Lyrics settings: Send to Glyph Museum turned on, Verified, Glyph Museum 2.5" width="480">
+</p>
 
 Glyph Lyrics also offers this on its first start, as **Send to the Matrix**.
 
