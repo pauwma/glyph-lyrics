@@ -53,6 +53,9 @@ Glyph Lyrics shows synced lyrics for the song playing on your phone, in full scr
 
 If Glyph Museum is installed on the same phone, Glyph Lyrics can send it the lyrics of the song playing, and its Lyrics theme sings them word by word on the back of the phone. The setting is off by default and appears only when Glyph Museum is installed.
 
+> [!NOTE]
+> This needs Glyph Museum 2.5 or later, the first version with the Lyrics theme.
+
 <p align="center">
   <img src="assets/matrix.gif" alt="A Phone (3) and a Phone (4a) Pro singing a lyric line word by word on their Glyph Matrix" width="100%">
 </p>
