@@ -56,6 +56,8 @@ If Glyph Museum is installed on the same phone, Glyph Lyrics can send it the lyr
 > [!NOTE]
 > This needs Glyph Museum 2.5 or later, the first version with the Lyrics theme.
 
+**[How to set it up, step by step →](MATRIX.md)**
+
 <p align="center">
   <img src="assets/matrix.gif" alt="A Phone (3) and a Phone (4a) Pro singing a lyric line word by word on their Glyph Matrix" width="100%">
 </p>
