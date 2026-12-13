@@ -64,6 +64,7 @@ Now play a song. The words appear on the Matrix as they are sung.
 | The song's title scrolls across | Glyph Lyrics found no synced lyrics for this song, so Lyrics shows the title instead. Check the song in Glyph Lyrics |
 | Nothing on the Matrix | Check **Auto-start** and **Notification access** in Beat (step 2), and **From another app** in Lyrics (step 3) |
 | No Send to Glyph Museum in Glyph Lyrics | Glyph Museum isn't installed, or is older than 2.5 |
+| No **From another app** under Lyrics from | Glyph Lyrics isn't installed on this phone. Install it first ([install guide](INSTALL.md)), then open the Lyrics settings again |
 | No Lyrics theme in Beat | Glyph Museum is older than 2.5: join the beta (step 1) |
 | Nothing new in the phone's Glyph settings | That's expected. Beat runs by itself with Auto-start. To play it on the Glyph Button instead, add the **Beat** toy in the phone's Glyph Toys settings |
 | Long words slide on the Phone (4a) Pro | Its Matrix is 13 by 13, so a word wider than that scrolls |
