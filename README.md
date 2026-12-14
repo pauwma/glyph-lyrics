@@ -7,7 +7,7 @@
 </p>
 
 <p align="center">
-  <a href="#install">Install</a> &nbsp;·&nbsp; <a href="#looks">Looks</a> &nbsp;·&nbsp; <a href="#on-the-glyph-matrix">Glyph Matrix</a> &nbsp;·&nbsp; <a href="PRIVACY.md">Privacy</a> &nbsp;·&nbsp; <a href="#removal-requests">Removal requests</a>
+  <a href="#install">Install</a> &nbsp;·&nbsp; <a href="#looks">Looks</a> &nbsp;·&nbsp; <a href="#on-the-glyph-matrix">Glyph Matrix</a> &nbsp;·&nbsp; <a href="CHANGELOG.md">Changelog</a> &nbsp;·&nbsp; <a href="PRIVACY.md">Privacy</a> &nbsp;·&nbsp; <a href="#removal-requests">Removal requests</a>
 </p>
 
 <br>
@@ -44,10 +44,12 @@ Glyph Lyrics shows synced lyrics for the song playing on your phone, in full scr
 
 | Setting | Choices |
 |---|---|
-| **Style** | Wipe and lift, Stage, or Dots |
+| **Style** | Wipe and lift, or Stage |
 | **Font** | NType 82 or NDot 55 |
 | **Text size** | 20 to 56 sp |
 | **Effects** | Focus on the current line, word lift, emphasis on held words, interlude dots |
+
+All of them live on the Look page in Settings, with a live preview of each change.
 
 ## On the Glyph Matrix
 
@@ -57,6 +59,12 @@ If Glyph Museum is installed on the same phone, Glyph Lyrics can send it the lyr
 > This needs Glyph Museum 2.5 or later, the first version with the Lyrics theme.
 
 **[How to set it up, step by step →](MATRIX.md)**
+
+While it sends, Glyph Lyrics keeps a notification, and you choose what it shows in Settings, Notification: the line being sung and the next one on a card, the lyrics in a player of their own with a button that pauses the Matrix, or one quiet line. Two quick settings tiles switch the lyrics in the notification and the sending to the Matrix.
+
+<p align="center">
+  <img src="assets/whats-new-1.1.png" alt="The Notification page with the Lyrics card and the Player, the Look page, and the two quick settings tiles" width="100%">
+</p>
 
 <p align="center">
   <img src="assets/matrix.gif" alt="A Phone (3) and a Phone (4a) Pro singing a lyric line word by word on their Glyph Matrix" width="100%">
