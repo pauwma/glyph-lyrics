@@ -88,10 +88,10 @@ Every release APK is scanned before it goes up.
 
 | Scanner | 1.1.0 |
 |---|---|
-| [VirusTotal](https://www.virustotal.com/gui/file/dd088eb81cd8e65bf9e32e5f895ce0cdaaeae8d2d47e31e9de9946e9039339e3) | No engine flags it (0 of 67) |
-| [Koodous](https://koodous.com/apks/dd088eb81cd8e65bf9e32e5f895ce0cdaaeae8d2d47e31e9de9946e9039339e3) | Not detected |
+| [VirusTotal](https://www.virustotal.com/gui/file/54544116285c1a93a570f58c68eb592448475dbe287dec04ec9d91c0bb69cdfe) | No engine flags it |
+| [Koodous](https://koodous.com/apks/54544116285c1a93a570f58c68eb592448475dbe287dec04ec9d91c0bb69cdfe) | Not detected |
 
-SHA-256: `dd088eb81cd8e65bf9e32e5f895ce0cdaaeae8d2d47e31e9de9946e9039339e3`
+SHA-256: `54544116285c1a93a570f58c68eb592448475dbe287dec04ec9d91c0bb69cdfe`
 
 The app does not check for updates itself. Obtainium does, or install the newer APK over the one you have.
 
