@@ -86,12 +86,12 @@ Opening the APK straight from a browser is blocked on many phones: Play Protect 
 
 Every release APK is scanned before it goes up.
 
-| Scanner | 1.0.0 |
+| Scanner | 1.1.0 |
 |---|---|
-| [VirusTotal](https://www.virustotal.com/gui/file/43180ec984ce0a4055d74425d2a091508e81bfde3ab9880e6e2e9e94ea7f35b1) | No engine flags it (0 of 65) |
-| [Koodous](https://koodous.com/apks/43180ec984ce0a4055d74425d2a091508e81bfde3ab9880e6e2e9e94ea7f35b1) | Not detected |
+| [VirusTotal](https://www.virustotal.com/gui/file/dd088eb81cd8e65bf9e32e5f895ce0cdaaeae8d2d47e31e9de9946e9039339e3) | No engine flags it (0 of 67) |
+| [Koodous](https://koodous.com/apks/dd088eb81cd8e65bf9e32e5f895ce0cdaaeae8d2d47e31e9de9946e9039339e3) | Not detected |
 
-SHA-256: `43180ec984ce0a4055d74425d2a091508e81bfde3ab9880e6e2e9e94ea7f35b1`
+SHA-256: `dd088eb81cd8e65bf9e32e5f895ce0cdaaeae8d2d47e31e9de9946e9039339e3`
 
 The app does not check for updates itself. Obtainium does, or install the newer APK over the one you have.
 
