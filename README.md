@@ -62,9 +62,7 @@ If Glyph Museum is installed on the same phone, Glyph Lyrics can send it the lyr
 
 While it sends, Glyph Lyrics keeps a notification, and you choose what it shows in Settings, Notification: the line being sung and the next one on a card, the lyrics in a player of their own with a button that pauses the Matrix, or one quiet line. Two quick settings tiles switch the lyrics in the notification and the sending to the Matrix.
 
-<p align="center">
-  <img src="assets/whats-new-1.1.png" alt="The Notification page with the Lyrics card and the Player, the Look page, and the two quick settings tiles" width="100%">
-</p>
+https://github.com/user-attachments/assets/0249be74-4437-40da-8ab9-86deaec36ead
 
 <p align="center">
   <img src="assets/matrix.gif" alt="A Phone (3) and a Phone (4a) Pro singing a lyric line word by word on their Glyph Matrix" width="100%">
